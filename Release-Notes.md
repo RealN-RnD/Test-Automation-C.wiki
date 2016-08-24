@@ -1,17 +1,17 @@
 ### GenTestR (Test Rail)
 
-1.0  
-1.1  
-1.2  
-1.3  
-1.4  
-1.5  
-1.6  
-1.7 - minor adjustments, new AUT variable - Copied to Netkulix and modified to work in Java (into the "TestRail" class)  
-1.8 - Modified initial popAsk to differentiate between Mac and other, instead of Windows and Mac. 
+G1.0  
+G1.1  
+G1.2  
+G1.3  
+G1.4  
+G1.5  
+G1.6  
+G1.7 - minor adjustments, new AUT variable - Copied to Netkulix and modified to work in Java (into the "TestRail" class)  
+G1.8 - Modified initial popAsk to differentiate between Mac and other, instead of Windows and Mac. 
 
 ### FixScript
 
 ### Netkulix
 
-0.1
+0.1 (TestRail alpha 1.8)
