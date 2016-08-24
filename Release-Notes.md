@@ -15,3 +15,6 @@ G1.8 - Modified initial popAsk to differentiate between Mac and other, instead o
 ### Netkulix
 
 0.1 (TestRail alpha 1.8)
+
+
+notes: possibly some inconsistency between G1.7/G1.8 and TestRail alpha 1.8 code. 
